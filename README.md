@@ -1,5 +1,7 @@
 # UniLAP: A Unified Latent Action Policy for Cross-Embodiment Manipulation
 
+**Accepted to ICLR 2027.**
+
 Project page: https://rayyoh.github.io/UniLAP/
 
 Paper: [arXiv](https://arxiv.org/abs/2610.16969) · [PDF](https://arxiv.org/pdf/2610.16969).
